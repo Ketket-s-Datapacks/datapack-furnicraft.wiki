@@ -3,6 +3,7 @@ Welcome to FurniCraft wiki!
 A Minecraft Quality of Life datapack for version 1.20 and above. This datapack introduces new furniture to your game. Currently, there are three main types of furniture available. Also it works compatible with all other texture packs. (No Texture Pack Required)
 
 ![main](https://github.com/efeketket/furnicraft/assets/117019767/4fc75008-b3fb-4fdf-bbcb-f921c01c0de1)
+![furnicraftmain2](https://github.com/efeketket/furnicraft/assets/117019767/f2fa3efc-4002-4c74-8e81-4a86078d957d)
 
 
 # CRAFTİNG & USAGE
