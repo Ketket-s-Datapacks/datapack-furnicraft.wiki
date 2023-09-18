@@ -15,6 +15,8 @@ A Minecraft Quality of Life datapack for version 1.20 and above. This datapack i
 
 ## FURNİTURE TYPES
 ![ezgif-1-3cc57f705a](https://github.com/efeketket/furnicraft/assets/117019767/4406d23a-b64a-422b-b7d2-4aefa4795805)
+![ezgif com-gif-maker](https://github.com/efeketket/furnicraft/assets/117019767/ac8077c9-63a0-4ddd-b40c-111313c9c329)
+
 
 # TUTORİAL VİDEOS
 
