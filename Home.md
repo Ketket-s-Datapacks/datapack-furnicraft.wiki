@@ -36,6 +36,6 @@ https://github.com/efeketket/furnicraft/assets/117019767/afec2a98-e15a-4d42-be9d
 ## CABİNET USAGE
 https://github.com/efeketket/furnicraft/assets/117019767/6553bbef-420b-43b0-b82a-45927f8a4ffb
 
-## MOBS SİTTİNG CHAİRS
+## MOBS SİTTİNG CHAİR
 https://github.com/efeketket/furnicraft/assets/117019767/2307c3a0-aaf9-4358-93cb-ff6d3af45a45
 
