@@ -39,3 +39,5 @@ https://github.com/efeketket/furnicraft/assets/117019767/6553bbef-420b-43b0-b82a
 ## MOBS SİTTİNG CHAİR
 https://github.com/efeketket/furnicraft/assets/117019767/2307c3a0-aaf9-4358-93cb-ff6d3af45a45
 
+![stackheader](https://github.com/user-attachments/assets/aa812a21-7c08-4f47-9445-a79d381b9fc0)
+
